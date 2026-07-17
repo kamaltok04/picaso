@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      PICASO | Physical Investment & Certified Asset Security Organization
+    </title>
+    <meta
+      name="description"
+      content="PICASO is the premium Real World Asset (RWA) infrastructure protocol built on Robinhood Chain, enabling secure, transparent, and fractional physical asset ownership."
+    />
+
+    <!-- SEO Tags -->
+    <link rel="canonical" href="https://picaso.network" />
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+      <div class="scroll-progress-bar" id="scrollProgress"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+    <div class="custom-cursor-glow" id="customCursorGlow"></div>
+
+    <!-- Ambient BG Glow Follower -->
+    <div class="bg-glow-follower" id="bgGlowFollower"></div>
+
+    <!-- Transparent Navbar -->
+    <header class="navbar" id="navbar">
+      <a href="#" class="logo cursor-interactive">
+        <div class="logo-icon">
+          <svg viewBox="0 0 100 100">
+            <polygon
+              points="50,15 90,85 10,85"
+              stroke="#B8FF00"
+              stroke-width="8"
+              fill="none"
+            />
+            <polygon points="50,30 80,80 20,80" fill="#B8FF00" />
+          </svg>
+        </div>
+        PICASO
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#" class="nav-link cursor-interactive">Home</a></li>
+          <li>
+            <a href="#how-it-works" class="nav-link cursor-interactive"
+              >About</a
+            >
+          </li>
+          <li>
+            <a href="#assets" class="nav-link cursor-interactive">Assets</a>
+          </li>
+          <li>
+            <a href="#security" class="nav-link cursor-interactive"
+              >Technology</a
+            >
+          </li>
+          <li>
+            <a href="#ecosystem" class="nav-link cursor-interactive"
+              >Ecosystem</a
+            >
+          </li>
+          <li>
+            <a href="#whitepaper" class="nav-link cursor-interactive"
+              >Whitepaper</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#app" class="nav-launch-btn cursor-interactive">
+          Launch App
+          <span class="btn-arrow">
+            <svg viewBox="0 0 24 24">
+              <line x1="5" y1="19" x2="19" y2="5" />
+              <polyline points="12,5 19,5 19,12" />
+            </svg>
+          </span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="home">
+        <canvas class="hero-canvas" id="heroParticles"></canvas>
+
+        <div class="hero-content reveal">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            RWA Infrastructure on Robinhood Chain
+          </div>
+          <h1 class="hero-title">
+            <span class="glow-text">Digitizing</span><br />
+            <span class="green-text">Real Value</span><br />
+            <span class="glow-text">for the</span><br />
+            <span class="glow-text">Decentralized Economy.</span>
+          </h1>
+          <p class="hero-subtitle">
+            PICASO is the Real World Asset infrastructure built on Robinhood
+            Chain that transforms physical assets into secure, transparent, and
+            tradable digital assets.
+          </p>
+          <div class="hero-cta">
+            <a href="#assets" class="btn btn-primary cursor-interactive">
+              Explore Assets
+              <span class="btn-arrow">
+                <svg viewBox="0 0 24 24">
+                  <line x1="5" y1="19" x2="19" y2="5" />
+                  <polyline points="12,5 19,5 19,12" />
+                </svg>
+              </span>
+            </a>
+            <a href="#whitepaper" class="btn btn-secondary cursor-interactive">
+              Whitepaper
+              <svg
+                style="width: 18px; height: 18px"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                ></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Futuristic Glass Cube & Floating Elements -->
+        <div class="hero-visual-wrapper reveal" id="heroVisual">
+          <svg class="connector-svg" id="connectorSvg">
+            <!-- Connecting neon paths with dash animation, populated in script.js -->
+            <path id="path-realestate" class="connector-line"></path>
+            <path id="path-gold" class="connector-line"></path>
+            <path id="path-painting" class="connector-line"></path>
+            <path id="path-solar" class="connector-line"></path>
+            <path id="path-pipeline" class="connector-line"></path>
+            <path id="path-bonds" class="connector-line"></path>
+          </svg>
+
+          <!-- 3D Glass Cube -->
+          <div class="cube-container">
+            <div class="cube-core">
+              <div class="cube-core-logo">
+                <svg viewBox="0 0 100 100">
+                  <polygon
+                    points="50,15 90,85 10,85"
+                    stroke="#101010"
+                    stroke-width="8"
+                    fill="none"
+                  />
+                  <polygon points="50,30 80,80 20,80" fill="#101010" />
+                </svg>
+                <span>PICASO</span>
+              </div>
+            </div>
+            <div class="glass-cube">
+              <div class="cube-face cube-front"></div>
+              <div class="cube-face cube-back"></div>
+              <div class="cube-face cube-right"></div>
+              <div class="cube-face cube-left"></div>
+              <div class="cube-face cube-top"></div>
+              <div class="cube-face cube-bottom"></div>
+            </div>
+          </div>
+
+          <!-- Floating nodes (Orbiting Icons) -->
+          <div
+            class="orbit-node node-realestate cursor-interactive"
+            data-node="realestate"
+            title="Real Estate"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <rect x="2" y="10" width="20" height="12" rx="2" />
+              <path d="M6 10V5a3 3 0 0 1 6 0v5" />
+              <path d="M18 10V8a2 2 0 0 0-4 0v2" />
+            </svg>
+          </div>
+          <div
+            class="orbit-node node-gold cursor-interactive"
+            data-node="gold"
+            title="Gold / Precious Metals"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <path d="M2 19h20M5 19l2-8h10l2 8M8 11l1-4h6l1 4M10 7V4h4v3" />
+            </svg>
+          </div>
+          <div
+            class="orbit-node node-painting cursor-interactive"
+            data-node="painting"
+            title="Fine Art"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21,15 16,10 5,21" />
+            </svg>
+          </div>
+          <div
+            class="orbit-node node-solar cursor-interactive"
+            data-node="solar"
+            title="Solar Panel / Renewable Energy"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="12" y1="3" x2="12" y2="21" />
+              <line x1="12" y1="3" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="12" y2="21" />
+              <line x1="12" y1="3" x2="21" y2="12" />
+              <line x1="3" y1="12" x2="12" y2="21" />
+            </svg>
+          </div>
+          <div
+            class="orbit-node node-pipeline cursor-interactive"
+            data-node="pipeline"
+            title="Infrastructure / Energy"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v6M12 16v6M2 12h6M16 12h6" />
+              <path d="M4.93 4.93l4.24 4.24M14.83 14.83l4.24 4.24" />
+            </svg>
+          </div>
+          <div
+            class="orbit-node node-bonds cursor-interactive"
+            data-node="bonds"
+            title="Financial Instruments"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            >
+              <line x1="18" y1="20" x2="18" y2="10" />
+              <line x1="12" y1="20" x2="12" y2="4" />
+              <line x1="6" y1="20" x2="6" y2="14" />
+              <path d="M2 20h20" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Section -->
+      <section class="stats-section">
+        <div class="glass-card stats-grid reveal">
+          <div class="stat-card">
+            <div class="stat-num" data-target="100" data-suffix="%">0%</div>
+            <div class="stat-label">On-chain Verified</div>
+          </div>
+          <div class="stat-card">
+            <div
+              class="stat-num"
+              data-target="1"
+              data-prefix="Instant"
+              style="font-size: 2.2rem; margin-top: 15px"
+            >
+              Instant
+            </div>
+            <div class="stat-label">Global Settlement</div>
+          </div>
+          <div class="stat-card">
+            <div
+              class="stat-num"
+              data-target="24"
+              data-prefix="1/"
+              data-suffix="7"
+            >
+              1/24/7
+            </div>
+            <div class="stat-label">Fractional Ownership</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="100" data-suffix="%">0%</div>
+            <div class="stat-label">Secure Smart Contracts</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works Section -->
+      <section class="how-it-works" id="how-it-works">
+        <div class="section-header reveal">
+          <span class="section-label">HOW IT WORKS</span>
+          <h2 class="section-title">
+            From Real World Assets <br />to
+            <span class="highlight-green">On-chain Ownership</span>
+          </h2>
+        </div>
+
+        <div class="timeline-container reveal" id="timelineContainer">
+          <!-- Connecting path -->
+          <div class="timeline-progress-line">
+            <div class="timeline-active-line" id="timelineProgress"></div>
+          </div>
+
+          <!-- Step 1 -->
+          <div class="timeline-step" data-step="1">
+            <div class="step-icon-wrapper cursor-interactive">
+              <span class="step-number">01</span>
+              <svg viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <path d="M11 8a3 3 0 0 0-3 3"></path>
+              </svg>
+            </div>
+            <h3 class="step-title">Asset Sourcing</h3>
+            <p class="step-desc">
+              PICASO sources high-quality real-world assets and performs strict
+              due diligence.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="timeline-step" data-step="2">
+            <div class="step-icon-wrapper cursor-interactive">
+              <span class="step-number">02</span>
+              <svg viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9 11l2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3 class="step-title">Verification & Audit</h3>
+            <p class="step-desc">
+              Assets are verified, appraised, and legally certified by our
+              trusted network partners.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="timeline-step" data-step="3">
+            <div class="step-icon-wrapper cursor-interactive">
+              <span class="step-number">03</span>
+              <svg viewBox="0 0 24 24">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="step-title">Tokenization</h3>
+            <p class="step-desc">
+              Assets are fractionalized and minted on the Robinhood Chain with
+              regulatory smart contracts.
+            </p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="timeline-step" data-step="4">
+            <div class="step-icon-wrapper cursor-interactive">
+              <span class="step-number">04</span>
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path
+                  d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="step-title">Global Access</h3>
+            <p class="step-desc">
+              Investors trade, transfer, or pool fractional shares instantly
+              with deep liquidity.
+            </p>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="timeline-step" data-step="5">
+            <div class="step-icon-wrapper cursor-interactive">
+              <span class="step-number">05</span>
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3 class="step-title">Transparent Settlement</h3>
+            <p class="step-desc">
+              Yield distributions, corporate actions, and audits are executed
+              instantly on-chain.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Asset Classes Section -->
+      <section class="asset-classes" id="assets">
+        <div class="section-header reveal">
+          <span class="section-label">ASSET CLASSES</span>
+          <h2 class="section-title">
+            Tokenize <span class="highlight-green">Real Value</span>
+          </h2>
+        </div>
+
+        <div class="asset-grid reveal">
+          <!-- Real Estate -->
+          <div class="glass-card asset-card cursor-interactive">
+            <div class="asset-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=600&auto=format&fit=crop"
+                alt="Real Estate"
+                class="asset-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="asset-card-content">
+              <h3 class="asset-title">Real Estate</h3>
+              <p class="asset-desc">
+                Fractional ownership in commercial complexes, premium
+                residential towers, and logistics hubs.
+              </p>
+              <div class="asset-btn-circle">
+                <svg viewBox="0 0 24 24">
+                  <line x1="5" y1="19" x2="19" y2="5" />
+                  <polyline points="12,5 19,5 19,12" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Precious Metals -->
+          <div class="glass-card asset-card cursor-interactive">
+            <div class="asset-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1610375461246-83df859d8222?q=80&w=600&auto=format&fit=crop"
+                alt="Precious Metals"
+                class="asset-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="asset-card-content">
+              <h3 class="asset-title">Precious Metals</h3>
+              <p class="asset-desc">
+                Direct asset backing in audited, secure gold, silver, and
+                platinum vaults across Europe & Asia.
+              </p>
+              <div class="asset-btn-circle">
+                <svg viewBox="0 0 24 24">
+                  <line x1="5" y1="19" x2="19" y2="5" />
+                  <polyline points="12,5 19,5 19,12" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Commodities -->
+          <div class="glass-card asset-card cursor-interactive">
+            <div class="asset-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=600&auto=format&fit=crop"
+                alt="Commodities"
+                class="asset-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="asset-card-content">
+              <h3 class="asset-title">Commodities</h3>
+              <p class="asset-desc">
+                Access high-demand energy resources, soft commodities, and
+                natural resource trade routes.
+              </p>
+              <div class="asset-btn-circle">
+                <svg viewBox="0 0 24 24">
+                  <line x1="5" y1="19" x2="19" y2="5" />
+                  <polyline points="12,5 19,5 19,12" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fine Art -->
+          <div class="glass-card asset-card cursor-interactive">
+            <div class="asset-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=600&auto=format&fit=crop"
+                alt="Fine Art"
+                class="asset-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="asset-card-content">
+              <h3 class="asset-title">Fine Art</h3>
+              <p class="asset-desc">
+                Invest in blue-chip collections, museum-grade classical
+                paintings, and high-value sculptures.
+              </p>
+              <div class="asset-btn-circle">
+                <svg viewBox="0 0 24 24">
+                  <line x1="5" y1="19" x2="19" y2="5" />
+                  <polyline points="12,5 19,5 19,12" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Renewable Energy -->
+          <div class="glass-card asset-card cursor-interactive">
+            <div class="asset-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=600&auto=format&fit=crop"
+                alt="Renewable Energy"
+                class="asset-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="asset-card-content">
+              <h3 class="asset-title">Renewable Energy</h3>
+              <p class="asset-desc">
+                Tokenize yield-generating solar grids, massive wind farms, and
+                next-generation storage plants.
+              </p>
+              <div class="asset-btn-circle">
+                <svg viewBox="0 0 24 24">
+                  <line x1="5" y1="19" x2="19" y2="5" />
+                  <polyline points="12,5 19,5 19,12" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Financial Instruments -->
+          <div class="glass-card asset-card cursor-interactive">
+            <div class="asset-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=600&auto=format&fit=crop"
+                alt="Financial Instruments"
+                class="asset-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="asset-card-content">
+              <h3 class="asset-title">Financial Instruments</h3>
+              <p class="asset-desc">
+                Trade government bonds, private credit funds, commercial bills,
+                and structured yield notes.
+              </p>
+              <div class="asset-btn-circle">
+                <svg viewBox="0 0 24 24">
+                  <line x1="5" y1="19" x2="19" y2="5" />
+                  <polyline points="12,5 19,5 19,12" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust & Security Section (Dark background) -->
+      <section class="security-section" id="security">
+        <div class="security-container">
+          <div class="security-content reveal">
+            <span class="security-label">TRUST & SECURITY</span>
+            <h2 class="security-title">
+              Built on
+              <span class="highlight-white">Transparency</span>.<br />Secured by
+              <span class="highlight-green">Blockchain</span>.
+            </h2>
+
+            <div class="security-features">
+              <!-- Feature 1 -->
+              <div class="sec-feat-item">
+                <div class="sec-feat-header">
+                  <div class="sec-feat-icon">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+                      ></path>
+                    </svg>
+                  </div>
+                  <h3 class="sec-feat-title">On-chain Ownership</h3>
+                </div>
+                <p class="sec-feat-desc">
+                  Verifiable, immutable, and cryptographic real-world asset
+                  ledger entries.
+                </p>
+              </div>
+
+              <!-- Feature 2 -->
+              <div class="sec-feat-item">
+                <div class="sec-feat-header">
+                  <div class="sec-feat-icon">
+                    <svg viewBox="0 0 24 24">
+                      <polyline points="16 18 22 12 16 6"></polyline>
+                      <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                  </div>
+                  <h3 class="sec-feat-title">Audited Contracts</h3>
+                </div>
+                <p class="sec-feat-desc">
+                  Open-source smart contract architecture rigorously audited by
+                  leading Web3 security teams.
+                </p>
+              </div>
+
+              <!-- Feature 3 -->
+              <div class="sec-feat-item">
+                <div class="sec-feat-header">
+                  <div class="sec-feat-icon">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                      ></path>
+                      <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                  </div>
+                  <h3 class="sec-feat-title">Legal Compliance</h3>
+                </div>
+                <p class="sec-feat-desc">
+                  Native compliance wrappers (KYC/AML checks) designed to
+                  dynamically comply with global laws.
+                </p>
+              </div>
+
+              <!-- Feature 4 -->
+              <div class="sec-feat-item">
+                <div class="sec-feat-header">
+                  <div class="sec-feat-icon">
+                    <svg viewBox="0 0 24 24">
+                      <rect
+                        x="3"
+                        y="11"
+                        width="18"
+                        height="11"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                  </div>
+                  <h3 class="sec-feat-title">Secure Custody</h3>
+                </div>
+                <p class="sec-feat-desc">
+                  Physical asset vault storage fully insured and structured with
+                  licensed institutional custodians.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D Glowing Shield -->
+          <div class="security-visual reveal">
+            <div class="shield-wrapper">
+              <div class="shield-pedestal"></div>
+              <div class="glowing-shield" id="securityShield">
+                <svg viewBox="0 0 100 120">
+                  <defs>
+                    <linearGradient
+                      id="shieldGrad"
+                      x1="0%"
+                      y1="0%"
+                      x2="100%"
+                      y2="100%"
+                    >
+                      <stop offset="0%" stop-color="rgba(184,255,0,0.15)" />
+                      <stop offset="100%" stop-color="rgba(90,255,0,0.02)" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M50 10 C 75 10, 85 20, 85 45 C 85 80, 50 110, 50 110 C 50 110, 15 80, 15 45 C 15 20, 25 10, 50 10 Z"
+                  />
+                  <path
+                    d="M50 25 C 68 25, 75 32, 75 50 C 75 75, 50 95, 50 95 C 50 95, 25 75, 25 50 C 25 32, 32 25, 50 25 Z"
+                    fill="none"
+                    stroke="#B8FF00"
+                    stroke-width="2"
+                    stroke-dasharray="4 4"
+                  />
+
+                  <!-- Inner Shield checkmark -->
+                  <polygon
+                    points="50,45 65,30 70,35 50,55 35,40 40,35"
+                    fill="#B8FF00"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ecosystem Section -->
+      <section class="ecosystem-section" id="ecosystem">
+        <div class="section-header reveal">
+          <span class="section-label">ECOSYSTEM</span>
+          <h2 class="section-title">
+            The <span class="highlight-green">PICASO Ecosystem</span>
+          </h2>
+        </div>
+
+        <div class="ecosystem-grid reveal">
+          <!-- Market -->
+          <div class="glass-card eco-card cursor-interactive">
+            <div class="eco-icon-wrapper">
+              <svg viewBox="0 0 24 24">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path
+                  d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="eco-card-title">PICASO Market</h3>
+            <p class="eco-card-desc">
+              Trade fractionalized, asset-backed tokens with instant clearing
+              and automated liquidity pools.
+            </p>
+            <div class="eco-arrow">
+              <svg viewBox="0 0 24 24">
+                <line x1="5" y1="19" x2="19" y2="5" />
+                <polyline points="12,5 19,5 19,12" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Vault -->
+          <div class="glass-card eco-card cursor-interactive">
+            <div class="eco-icon-wrapper">
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <h3 class="eco-card-title">PICASO Vault</h3>
+            <p class="eco-card-desc">
+              Safeguard custody details, compliance legal frameworks, and
+              digital wrapper security profiles.
+            </p>
+            <div class="eco-arrow">
+              <svg viewBox="0 0 24 24">
+                <line x1="5" y1="19" x2="19" y2="5" />
+                <polyline points="12,5 19,5 19,12" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Launchpad -->
+          <div class="glass-card eco-card cursor-interactive">
+            <div class="eco-icon-wrapper">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 2L2 22h20L12 2z"></path>
+                <path d="M12 18V6"></path>
+              </svg>
+            </div>
+            <h3 class="eco-card-title">PICASO Launchpad</h3>
+            <p class="eco-card-desc">
+              Raise capital and tokenized fractional assets directly from global
+              investors on Robinhood Chain.
+            </p>
+            <div class="eco-arrow">
+              <svg viewBox="0 0 24 24">
+                <line x1="5" y1="19" x2="19" y2="5" />
+                <polyline points="12,5 19,5 19,12" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Oracle -->
+          <div class="glass-card eco-card cursor-interactive">
+            <div class="eco-icon-wrapper">
+              <svg viewBox="0 0 24 24">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <h3 class="eco-card-title">PICASO Oracle</h3>
+            <p class="eco-card-desc">
+              Real-time off-chain price feeds, asset appraisals, and physical
+              inventory audit confirmation.
+            </p>
+            <div class="eco-arrow">
+              <svg viewBox="0 0 24 24">
+                <line x1="5" y1="19" x2="19" y2="5" />
+                <polyline points="12,5 19,5 19,12" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vision Section -->
+      <section class="vision-section" id="whitepaper">
+        <div class="glass-card vision-card reveal">
+          <div class="vision-left">
+            <h2 class="vision-title">
+              Join the Future of <br /><span class="glow-green"
+                >Real World Assets</span
+              >
+            </h2>
+            <p class="vision-desc">
+              PICASO is building the institutional-grade rails that bridge
+              real-world physical assets with global, automated, trustless
+              liquidity. Sign up to participate in upcoming tokenization
+              campaigns.
+            </p>
+            <a href="#get-started" class="btn btn-primary cursor-interactive">
+              Get Started
+              <span class="btn-arrow">
+                <svg viewBox="0 0 24 24">
+                  <line x1="5" y1="19" x2="19" y2="5" />
+                  <polyline points="12,5 19,5 19,12" />
+                </svg>
+              </span>
+            </a>
+          </div>
+
+          <!-- Rotating Holographic Earth -->
+          <div class="vision-right">
+            <div class="earth-pedestal"></div>
+            <div class="hologram-ring ring-1"></div>
+            <div class="hologram-ring ring-2"></div>
+            <div class="hologram-ring ring-3"></div>
+
+            <div class="holographic-earth-container" id="visionGlobe">
+              <div class="globe-sphere">
+                <div class="globe-map"></div>
+                <div class="globe-grid"></div>
+                <div class="hologram-scanner"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo footer-logo cursor-interactive">
+            <div class="logo-icon">
+              <svg viewBox="0 0 100 100">
+                <polygon
+                  points="50,15 90,85 10,85"
+                  stroke="#B8FF00"
+                  stroke-width="8"
+                  fill="none"
+                />
+                <polygon points="50,30 80,80 20,80" fill="#B8FF00" />
+              </svg>
+            </div>
+            PICASO
+          </a>
+          <p class="footer-tagline">
+            Physical Investment & Certified Asset Security Organization.
+            Transforming physical infrastructure into tradeable, fractional
+            capital on the blockchain.
+          </p>
+        </div>
+
+        <div class="footer-partners">
+          <span class="partner-label">Built on</span>
+          <div class="partner-logo-item">
+            <!-- Feather representing Robinhood Chain symbol -->
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path>
+              <line x1="16" y1="8" x2="2" y2="22"></line>
+              <line x1="17.5" y1="15" x2="9" y2="22"></line>
+            </svg>
+            Robinhood Chain
+          </div>
+        </div>
+
+        <div class="footer-socials">
+          <span class="social-title">Follow Us</span>
+          <div class="social-links">
+            <!-- Twitter / X -->
+            <a
+              href="#"
+              class="social-icon-btn cursor-interactive"
+              aria-label="Twitter"
+            >
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                />
+              </svg>
+            </a>
+            <!-- Telegram -->
+            <a
+              href="#"
+              class="social-icon-btn cursor-interactive"
+              aria-label="Telegram"
+            >
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.69-.52.36-1 .53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.35-.49.97-.74 3.79-1.65 6.32-2.73 7.59-3.25 3.61-1.48 4.36-1.74 4.85-1.75.11 0 .35.03.5.16.13.12.17.29.19.41z"
+                />
+              </svg>
+            </a>
+            <!-- Discord -->
+            <a
+              href="#"
+              class="social-icon-btn cursor-interactive"
+              aria-label="Discord"
+            >
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.094 13.094 0 0 1-1.873-.894.077.077 0 0 1-.008-.128c.126-.093.252-.19.372-.287a.075.075 0 0 1 .077-.011c3.92 1.793 8.18 1.793 12.061 0a.073.073 0 0 1 .078.009c.12.099.246.195.373.289a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.156-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.156 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.156-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.156 2.418z"
+                />
+              </svg>
+            </a>
+            <!-- Github -->
+            <a
+              href="#"
+              class="social-icon-btn cursor-interactive"
+              aria-label="Github"
+            >
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PICASO. All rights reserved.</p>
+        <div style="display: flex; gap: 24px">
+          <a
+            href="#"
+            class="nav-link cursor-interactive"
+            style="font-size: 0.85rem; padding: 0"
+            >Privacy Policy</a
+          >
+          <a
+            href="#"
+            class="nav-link cursor-interactive"
+            style="font-size: 0.85rem; padding: 0"
+            >Terms of Service</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- GSAP-like vanilla engine script -->
+    <script src="script.js"></script>
+  </body>
+</html>
